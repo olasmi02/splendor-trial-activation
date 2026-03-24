@@ -1,6 +1,6 @@
 # Splendor Analytics – Trial Activation Data Challenge
 
-**Prize:** ₦100,000 | **Host:** Splendor Analytics
+**Host:** Splendor Analytics
 
 ---
 
